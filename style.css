@@ -1,0 +1,42 @@
+/* Обнуление стилей и запрет прокрутки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #1a1a1d; /* Темный индустриальный фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Стилизация холста */
+#gameCanvas {
+    display: block;
+    image-rendering: pixelated; /* Для четкости спрайтов, если они маленькие */
+    background: linear-gradient(to bottom, #1a1a1d 0%, #4e4e50 100%);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Стили для игрового оверлея (на будущее) */
+#game-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    border: 4px solid #c3073f; /* Рамка в стиле Punk */
+    opacity: 0.1;
+    z-index: 10;
+}
+
+/* Курсор в стиле игры */
+body {
+    cursor: crosshair;
+}
